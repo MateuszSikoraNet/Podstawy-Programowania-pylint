@@ -1,0 +1,20 @@
+[project]
+name = "podstawy-programowania-pylint"
+version = "1.0.0"
+requires-python = ">=3.12, <3.15"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pylint>=4.2.0",
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+# This is not a library to publish, only a project whose dependencies uv manages.
+package = false
+
+[tool.pytest.ini_options]
+# Lets the tests do "from gradebook import Gradebook".
+pythonpath = ["src"]
+testpaths = ["tests"]
